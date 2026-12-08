@@ -60,7 +60,7 @@ public class Elevator extends SubsystemBase {
 
 
 public Pair<Angle,Angle> calculateSetpoint(Angle angle, Distance height){
-  return Pair.of(Rotations.of((height.in(Meters) * 50)).plus(angle), Rotations.of((height.in(Meters) * 50)).minus(angle));
+  return Pair.of(Rotations.of((height.in(Meters) * 50)).plus(angle.times(18)), Rotations.of((height.in(Meters) * 50)).minus(angle.times(18)));
 }
 
 
